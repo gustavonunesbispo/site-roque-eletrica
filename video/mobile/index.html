@@ -12,10 +12,10 @@
       #root, #cena, #luz { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; }
       #luz { opacity: 0; }
       #halo {
-        position: absolute; left: 93px; top: -273px; width: 1500px; height: 1500px;
+        position: absolute; left: -341px; top: -236px; width: 1500px; height: 1500px;
         background: radial-gradient(closest-side, rgb(255 198 41 / .34), rgb(255 198 41 / .17) 30%, rgb(255 198 41 / .06) 62%, rgb(255 198 41 / 0));
       }
-      .lampada { position: absolute; left: 654px; top: 290px; width: 378px; height: 540px; overflow: visible; }
+      .lampada { position: absolute; left: 234px; top: 340px; width: 350px; height: 500px; overflow: visible; }
       .apagada { color: var(--apagada); }
       .acesa { color: var(--branco); }
       .acesa :is(.l-f1, .l-f2, .l-f3, .l-f4, .l-f5, .l-hold, .l-wave) { color: var(--luz); }
@@ -38,9 +38,9 @@
     <div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1080" data-height="1920">
       <div id="cena" class="clip" data-start="0" data-duration="8" data-track-index="0">
         <svg id="fio" viewBox="0 0 1080 1920">
-          <path class="base" d="M-20 745 C 150 745 240 868 480 868 S 843 900 843 818" />
-          <path class="energia" pathLength="1000" stroke-dasharray="1000 1000" stroke-dashoffset="1000" d="M-20 745 C 150 745 240 868 480 868 S 843 900 843 818" />
-          <path id="faisca" pathLength="1000" stroke-dasharray="40 2000" stroke-dashoffset="45" d="M-20 745 C 150 745 240 868 480 868 S 843 900 843 818" />
+          <path class="base" d="M-20 745 C 90 745 170 874 290 880 S 413 905 413 828" />
+          <path class="energia" pathLength="1000" stroke-dasharray="1000 1000" stroke-dashoffset="1000" d="M-20 745 C 90 745 170 874 290 880 S 413 905 413 828" />
+          <path id="faisca" pathLength="1000" stroke-dasharray="40 2000" stroke-dashoffset="45" d="M-20 745 C 90 745 170 874 290 880 S 413 905 413 828" />
         </svg>
         <svg class="lampada apagada" viewBox="540 100 2048 2928" fill="none">
           <g id="desenho">
